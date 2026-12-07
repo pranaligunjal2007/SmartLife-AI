@@ -84,15 +84,6 @@ h1, h2, h3 {
     color: #334155 !important;
 }
 
-/* TEXT INPUT */
-.stApp input,
-.stApp textarea {
-    background-color: #FFFFFF !important;
-    color: #1E293B !important;
-    -webkit-text-fill-color: #1E293B !important;
-    border: 1px solid #CBD5E1 !important;
-    border-radius: 9px !important;
-}
 
 /* DATE AND NUMBER INPUT */
 .stApp [data-baseweb="input"],
@@ -217,26 +208,91 @@ hr {
     opacity: 1 !important;
     font-weight: 600 !important;
 }
-/* MAKE ALL INPUT PLACEHOLDER TEXT DARK AND CLEAR */
 
-.stTextInput input::placeholder,
-.stTextArea textarea::placeholder,
-.stNumberInput input::placeholder,
-[data-testid="stSelectbox"] input::placeholder {
+.stApp input::placeholder,
+.stApp textarea::placeholder {
+    color: #1E293B !important;
+    opacity: 1 !important;
+    -webkit-text-fill-color: #1E293B !important;
+}
+
+/* STREAMLIT INPUT PLACEHOLDERS */
+.stApp [data-baseweb="input"] input::placeholder {
+    color: #1E293B !important;
+    opacity: 1 !important;
+}
+/* SMARTLIFE AI - CLEAR INPUT FIELDS */
+
+/* Text input and number input */
+.stApp [data-testid="stTextInput"] input,
+.stApp [data-testid="stNumberInput"] input,
+.stApp [data-testid="stDateInput"] input {
+    background: #DBEAFE !important;
+    color: #172554 !important;
+    -webkit-text-fill-color: #172554 !important;
+    border: 2px solid #60A5FA !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    opacity: 1 !important;
+}
+
+/* Placeholder text */
+.stApp [data-testid="stTextInput"] input::placeholder,
+.stApp [data-testid="stNumberInput"] input::placeholder {
+    color: #334155 !important;
+    -webkit-text-fill-color: #334155 !important;
+    opacity: 1 !important;
+    font-weight: 600 !important;
+}
+
+/* Text area */
+.stApp [data-testid="stTextArea"] textarea {
+    background: #DBEAFE !important;
+    color: #172554 !important;
+    -webkit-text-fill-color: #172554 !important;
+    border: 2px solid #60A5FA !important;
+    font-weight: 600 !important;
+}
+
+.stApp [data-testid="stTextArea"] textarea::placeholder {
     color: #334155 !important;
     opacity: 1 !important;
-    -webkit-text-fill-color: #334155 !important;
+}
+/* FORCE PLACEHOLDER VISIBILITY */
+.stApp div[data-baseweb="base-input"] input::placeholder {
+    color: #000000 !important;
+    opacity: 1 !important;
+    -webkit-text-fill-color: #000000 !important;
 }
 
-/* INPUT TEXT */
-.stTextInput input,
-.stTextArea textarea,
-.stNumberInput input {
-    color: #1E293B !important;
-    -webkit-text-fill-color: #1E293B !important;
-    font-weight: 500 !important;
+.stApp input[placeholder]::placeholder {
+    color: #000000 !important;
+    opacity: 1 !important;
+    -webkit-text-fill-color: #000000 !important;
 }
+/* MAKE INPUT LABELS DARK AND CLEAR */
 
+.stApp [data-testid="stWidgetLabel"] p,
+.stApp [data-testid="stWidgetLabel"] label,
+.stApp .stTextInput label,
+.stApp .stNumberInput label,
+.stApp .stTextArea label,
+.stApp .stDateInput label,
+.stApp [data-testid="stWidgetLabel"] * {
+    color: #0F172A !important;
+    -webkit-text-fill-color: #0F172A !important;
+    opacity: 1 !important;
+    font-weight: 700 !important;
+    font-size: 16px !important;
+}
+/* SIDEBAR NAVIGATION HEADING */
+[data-testid="stSidebar"] [data-testid="stWidgetLabel"] p {
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+    font-weight: 800 !important;
+    opacity: 1 !important;
+    font-size: 17px !important;
+}
 </style>
 """, unsafe_allow_html=True)
 
