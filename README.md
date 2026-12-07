@@ -79,7 +79,7 @@ SmartLife-AI/
 ### Step 1: Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/pranaligunjal2007/SmartLife-AI.git
 ```
 
 ### Step 2: Open project folder
