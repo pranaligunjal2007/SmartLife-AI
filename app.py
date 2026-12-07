@@ -217,7 +217,25 @@ hr {
     opacity: 1 !important;
     font-weight: 600 !important;
 }
+/* MAKE ALL INPUT PLACEHOLDER TEXT DARK AND CLEAR */
 
+.stTextInput input::placeholder,
+.stTextArea textarea::placeholder,
+.stNumberInput input::placeholder,
+[data-testid="stSelectbox"] input::placeholder {
+    color: #334155 !important;
+    opacity: 1 !important;
+    -webkit-text-fill-color: #334155 !important;
+}
+
+/* INPUT TEXT */
+.stTextInput input,
+.stTextArea textarea,
+.stNumberInput input {
+    color: #1E293B !important;
+    -webkit-text-fill-color: #1E293B !important;
+    font-weight: 500 !important;
+}
 
 </style>
 """, unsafe_allow_html=True)
